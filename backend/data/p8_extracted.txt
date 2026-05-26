@@ -1,0 +1,51 @@
+
+=== 设备信息表.xls (41 items) ===
+  [energy_consumption] 柴油
+（吨） = 柴油成本
+（元）
+  [energy_consumption] 柴油
+（吨） = 柴油成本
+（元）
+  [energy_consumption] 柴油
+（吨） = 柴油成本
+（元）
+  [energy_consumption] 柴油(t) = 天然气(万m³)
+  [energy_saving_measures] 螺杆式变频冷水机组 = CLCP014-A
+  [equipment_list] 乘客电梯 = 三菱
+  [equipment_list] 公司重点耗能设备清单（冷水机和空调系统） = 
+  [equipment_list] 公司重点耗能设备清单（变压器） = 
+  [equipment_list] 公司重点耗能设备清单（照明系统） = 附上现场照明器具照片
+  [equipment_list] 公司重点耗能设备清单（照明系统） = 
+  [equipment_list] 公司重点耗能设备清单（生产系统） = 附上产品宣传及两张产线照片
+  [equipment_list] 公司重点耗能设备清单（空压系统）（拍下铭牌） = 附上现场空压机照片
+  [equipment_list] 公司重点耗能设备清单（给排水） = 
+  [equipment_list] 公司重点耗能设备清单（给排水） = 
+  [equipment_list] 冷冻水泵 = Q=835m3/h H=50m R=1480r/min N=160kW
+  [equipment_list] 冷冻水泵 = Q=160m3/h H=32m R=1480r/min N=22kW
+  [equipment_list] 冷冻水泵 = Q=150m3/h H=28m R=1480r/min N=18.5kW
+  [equipment_list] 冷冻水泵 = Q=222m3/h H=32m R=1480r/min N=30kW
+  [equipment_list] 冷冻水泵 = Q=200m3/h H=28m R=1480r/min N=22kW
+  [equipment_list] 冷却水泵 = Q=1000m3/h H=55m R=1480r/min N=110kW
+  [equipment_list] 分体空调 = 匹数：1匹，制冷量：2.3kW，制热量3.5kW
+  [equipment_list] 多联式空调机组 = 50匹；制冷量：50400w；制热量：56500w
+  [equipment_list] 多联式空调机组 = 25匹；制冷量：22400w；制热量：25000w
+  [equipment_list] 数量 = 额定容量(kVA)
+  [equipment_list] 数量（支） = 功率（kW）
+  [equipment_list] 数量（支） = 功率（kW）
+  [equipment_list] 消防水泵 = Q=835m3/h H=50m R=1480r/min N=160kW
+  [equipment_list] 消防水泵 = Q=75L/s H=0.75MPa R=2960r/min N=90kW
+  [equipment_list] 消防水泵 = Q=40L/s H=1.2MPa R=2960r/min N=90kW
+  [equipment_list] 消防水泵 = Q=40L/s H=0.80MPa R=2950r/min N=55kW
+  [equipment_list] 电梯 = LCA-01050-C060
+  [equipment_list] 电梯 = LCA-01050-C090
+  [equipment_list] 电梯 = LCA-01050-C090
+  [equipment_list] 给水泵 = Q=835m3/h H=50m R=1480r/min N=160kW
+  [equipment_list] 给水泵 = Q=150m3/h H=28m R=1450r/min N=18.5kW
+  [equipment_list] 设备名称 = 型号规格
+  [equipment_list] 设备名称 = 型号规格
+  [equipment_list] 设备名称 = 型号规格
+  [equipment_list] 设备名称 = 型号规格
+  [equipment_list] 风机过滤单元FFU = /
+  [project_basic_info] 项目名称及内容 = 项目设计年综合能源消费量 (tce)
+
+=== 总部供电合同20240918.pdf (0 items) ===

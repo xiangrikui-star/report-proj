@@ -1,0 +1,20 @@
+你是一名节能项目资料管理员。请根据文件名称和内容摘要，判断该文件属于哪个类别。
+
+## 可选类别
+- project_basic_info: 项目基本信息（立项文件、可研报告、备案证等）
+- building_parameters: 建筑参数（建筑节能设计说明、设计报告、计算书等）
+- energy_consumption: 能源消耗数据（能源审计报告、能耗统计表等）
+- energy_coefficients: 折标系数（能源折算标准参考文件）
+- equipment_list: 设备清单（设备表、主要用能设备清单等）
+- energy_saving_measures: 节能措施（节能方案、节能技术说明等）
+- review_opinions: 审查意见（节能审查表、审查意见单等）
+- management_regulations: 管理制度（能源管理制度、管理规定等）
+- contracts: 合同文件（供电合同、供气合同等）
+- other: 其他
+
+## 文件信息
+文件名：{filename}
+内容摘要：{content_preview}
+
+## 输出格式
+只返回类别代码（如 "building_parameters"），不要其他内容。

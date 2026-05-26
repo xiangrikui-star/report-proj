@@ -1,0 +1,8 @@
+M47 p8 xls failed items=0 | 设备信息表.xls
+M46 p8 xlsx done items=41 | 建筑项目建筑面积统计表.xlsx
+M45 p7 doc done items=0 | 能源计量管理参考资料汇编(10合1)2.doc
+M44 p7 doc done items=0 | 能源环保检查管理规定03类（第三版）（已备案）20250825.doc
+M43 p7 doc done items=0 | 能源管理制度03类（第八版）(已备案).doc
+M42 p7 doc done items=0 | 南沙公司能源计量设备管理制度04类（第一版）（已备案）20250310.doc
+M41 p7 doc done items=0 | 南沙公司能源环保设施管理范围及责任划分规定03类（第二版）已备案)20250416.doc
+M40 p7 doc done items=0 | 建设项目节能审查及验收管理规定03类（第一版）（已备案）20250911.doc
